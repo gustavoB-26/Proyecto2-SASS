@@ -1,0 +1,24 @@
+//Variables
+$primary-color: #3498db;
+$font-stack: 'Arial', sans-serif;
+
+//Anidacion de estilos
+header{
+    background-color: $primary-color;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+    h1{
+        font-family: $font-stack;
+    }
+}
+
+section{
+    padding: 20px;
+
+    p{
+        color: $primary-color;
+        font-size: 16px;
+    }
+}
